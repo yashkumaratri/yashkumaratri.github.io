@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 446" width="1500" height="446" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<marker id="aInk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#1a1a1a"/></marker>
+<marker id="aGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#6b6b6b"/></marker>
+<marker id="aBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#0072B2"/></marker>
+<marker id="aVerm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 Z" fill="#D55E00"/></marker>
+</defs>
+<rect x="0" y="0" width="1500" height="446" fill="#ffffff"/>
+<rect x="1170.0" y="9.0" width="24.0" height="16.0" rx="4" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="1202.0" y="23.0" text-anchor="start" fill="#6b6b6b" style="font-size:17px">current work</text>
+<rect x="1312.0" y="9.0" width="24.0" height="16.0" rx="4" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="1344.0" y="23.0" text-anchor="start" fill="#6b6b6b" style="font-size:17px">future directions</text>
+<text x="24.0" y="24.0" text-anchor="start" fill="#6b6b6b" style="font-size:19px">deployment</text>
+<text x="700.0" y="24.0" text-anchor="middle" fill="#6b6b6b" style="font-size:19px">facts, guidelines, and norms change over time</text>
+<line x1="24.0" y1="42.0" x2="1475.0" y2="42.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aInk)"/>
+<circle cx="24.0" cy="42.0" r="4.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1"/>
+<text x="1476.0" y="64.0" text-anchor="end" fill="#6b6b6b" style="font-size:17px">time</text>
+<circle cx="140.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="200.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="260.0" cy="42.0" r="7" fill="#D55E00" stroke="#D55E00" stroke-width="1"/>
+<circle cx="320.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="380.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="440.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="500.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="560.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="620.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="680.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="740.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="800.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="860.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="920.0" cy="42.0" r="5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="980.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1040.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1100.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1160.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1220.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1280.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1340.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<circle cx="1400.0" cy="42.0" r="4.5" fill="#ffffff" stroke="#6b6b6b" stroke-width="1.3"/>
+<line x1="260.0" y1="51.0" x2="260.0" y2="85.0" stroke="#D55E00" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aVerm)"/>
+<text x="271.0" y="72.0" text-anchor="start" fill="#D55E00" style="font-size:19px">corrections and feedback</text>
+<path d="M612 51 Q612 58 619 58 H763 Q770 58 770 65 Q770 58 777 58 H921 Q928 58 928 51" fill="none" stroke="#0072B2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="770.0" y1="66.0" x2="770.0" y2="85.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aBlue)"/>
+<text x="781.0" y="78.0" text-anchor="start" fill="#0072B2" style="font-size:19px">new evidence</text>
+<rect x="24.0" y="88.0" width="430.0" height="288.0" rx="12" fill="#fafbfc" stroke="#d6dbe1" stroke-width="1.2"/>
+<rect x="40.0" y="102.0" width="40.0" height="40.0" rx="9" fill="#e6f0f7" stroke="none" stroke-width="0"/>
+<text x="92.0" y="119.0" text-anchor="start" fill="#1a1a1a" style="font-size:23px;font-weight:700">(a) Repair</text>
+<text x="92.0" y="143.0" text-anchor="start" fill="#6b6b6b" style="font-size:18.5px">Targeted knowledge editing</text>
+<line x1="60.0" y1="111.0" x2="51.0" y2="124.0" stroke="#0072B2" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="60.0" y1="111.0" x2="69.0" y2="124.0" stroke="#0072B2" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="51.0" y1="124.0" x2="51.0" y2="134.0" stroke="#0072B2" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="69.0" y1="124.0" x2="69.0" y2="134.0" stroke="#0072B2" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="60.0" cy="111.0" r="3.6" fill="#ffffff" stroke="#0072B2" stroke-width="1.7"/>
+<circle cx="51.0" cy="124.0" r="3.6" fill="#ffffff" stroke="#0072B2" stroke-width="1.7"/>
+<circle cx="51.0" cy="134.0" r="2.8" fill="#ffffff" stroke="#0072B2" stroke-width="1.7"/>
+<circle cx="69.0" cy="134.0" r="2.8" fill="#ffffff" stroke="#0072B2" stroke-width="1.7"/>
+<circle cx="69.0" cy="124.0" r="4.3" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="120.0" cy="214.0" r="52" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<path d="M115.5 162.2 A36.4 36.4 0 0 0 167.1 192.0" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M167.1 236.0 A36.4 36.4 0 0 0 115.5 265.8" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75.0 240.0 A30.0 30.0 0 0 0 75.0 188.0" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120.0" y1="214.0" x2="99.0" y2="198.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="99.0" y1="198.0" x2="85.0" y2="181.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="99.0" y1="198.0" x2="107.0" y2="176.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="120.0" y1="214.0" x2="139.0" y2="231.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="139.0" y1="231.0" x2="155.0" y2="246.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="139.0" y1="231.0" x2="133.0" y2="253.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="120.0" y1="214.0" x2="143.0" y2="197.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="143.0" y1="197.0" x2="158.0" y2="185.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="120.0" cy="214.0" r="4.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.3"/>
+<circle cx="99.0" cy="198.0" r="6.5" fill="#D55E00" stroke="#D55E00" stroke-width="1"/>
+<circle cx="85.0" cy="181.0" r="4.2" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="107.0" cy="176.0" r="4.2" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="139.0" cy="231.0" r="4.5" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="155.0" cy="246.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="133.0" cy="253.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="143.0" cy="197.0" r="4.5" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="158.0" cy="185.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="358.0" cy="214.0" r="52" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<path d="M353.5 162.2 A36.4 36.4 0 0 0 405.1 192.0" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M405.1 236.0 A36.4 36.4 0 0 0 353.5 265.8" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M313.0 240.0 A30.0 30.0 0 0 0 313.0 188.0" fill="none" stroke="#e6e6e6" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="358.0" y1="214.0" x2="337.0" y2="198.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="337.0" y1="198.0" x2="323.0" y2="181.0" stroke="#0072B2" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="337.0" y1="198.0" x2="345.0" y2="176.0" stroke="#0072B2" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="358.0" y1="214.0" x2="377.0" y2="231.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="377.0" y1="231.0" x2="393.0" y2="246.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="377.0" y1="231.0" x2="371.0" y2="253.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="358.0" y1="214.0" x2="381.0" y2="197.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="381.0" y1="197.0" x2="396.0" y2="185.0" stroke="#c8c8c8" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="358.0" cy="214.0" r="4.8" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.3"/>
+<circle cx="337.0" cy="198.0" r="6.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="323.0" cy="181.0" r="4.2" fill="#ffffff" stroke="#0072B2" stroke-width="2"/>
+<circle cx="345.0" cy="176.0" r="4.2" fill="#ffffff" stroke="#0072B2" stroke-width="2"/>
+<circle cx="377.0" cy="231.0" r="4.5" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="393.0" cy="246.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="371.0" cy="253.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="381.0" cy="197.0" r="4.5" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<circle cx="396.0" cy="185.0" r="3.8" fill="#ffffff" stroke="#9b9b9b" stroke-width="1.3"/>
+<line x1="180.0" y1="207.0" x2="296.0" y2="207.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aInk)"/>
+<text x="239.0" y="198.0" text-anchor="middle" fill="#1a1a1a" style="font-size:19px">edit</text>
+<path d="M298 226 H182" fill="none" stroke="#1a1a1a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aInk)"/>
+<text x="239.0" y="249.0" text-anchor="middle" fill="#6b6b6b" style="font-size:17px">rollback</text>
+<text x="120.0" y="288.0" text-anchor="middle" fill="#6b6b6b" style="font-size:19px">before</text>
+<text x="358.0" y="288.0" text-anchor="middle" fill="#6b6b6b" style="font-size:19px">after</text>
+<rect x="42.0" y="300.0" width="149.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="52.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">hyperbolic edits</text>
+<rect x="199.0" y="300.0" width="148.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="209.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">vision-language</text>
+<rect x="355.0" y="300.0" width="84.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="365.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">rollback</text>
+<rect x="42.0" y="334.0" width="182.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="52.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">edits that generalize</text>
+<rect x="232.0" y="334.0" width="157.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="242.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">circuit-level edits</text>
+<rect x="530.0" y="88.0" width="480.0" height="288.0" rx="12" fill="#f1f7fb" stroke="#0072B2" stroke-width="1.8"/>
+<rect x="546.0" y="102.0" width="40.0" height="40.0" rx="9" fill="#ffffff" stroke="#0072B2" stroke-width="1.2"/>
+<text x="598.0" y="119.0" text-anchor="start" fill="#1a1a1a" style="font-size:23px;font-weight:700">(b) Adapt</text>
+<text x="598.0" y="143.0" text-anchor="start" fill="#6b6b6b" style="font-size:18.5px">Continual learning without forgetting</text>
+<line x1="555.0" y1="115.0" x2="566.0" y2="111.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="555.0" y1="115.0" x2="566.0" y2="123.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="555.0" y1="131.0" x2="566.0" y2="111.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="555.0" y1="131.0" x2="566.0" y2="123.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="566.0" y1="111.0" x2="577.0" y2="115.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="566.0" y1="111.0" x2="577.0" y2="131.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="566.0" y1="123.0" x2="577.0" y2="115.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="566.0" y1="123.0" x2="577.0" y2="131.0" stroke="#0072B2" stroke-width="1.1" stroke-linecap="round"/>
+<line x1="555.0" y1="115.0" x2="566.0" y2="135.0" stroke="#0072B2" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="555.0" y1="131.0" x2="566.0" y2="135.0" stroke="#0072B2" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="566.0" y1="135.0" x2="577.0" y2="115.0" stroke="#0072B2" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="566.0" y1="135.0" x2="577.0" y2="131.0" stroke="#0072B2" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="555.0" cy="115.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="555.0" cy="131.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="566.0" cy="111.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="566.0" cy="123.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="577.0" cy="115.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="577.0" cy="131.0" r="3" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<circle cx="566.0" cy="135.0" r="3.8" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<rect x="554.0" y="164.0" width="184.0" height="32.0" rx="8" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<text x="646.0" y="186.0" text-anchor="middle" fill="#1a1a1a" style="font-size:18px">read new evidence</text>
+<rect x="808.0" y="164.0" width="184.0" height="32.0" rx="8" fill="#ffffff" stroke="#0072B2" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="900.0" y="186.0" text-anchor="middle" fill="#1a1a1a" style="font-size:18px">write its own edits</text>
+<rect x="819.0" y="244.0" width="162.0" height="32.0" rx="8" fill="#ffffff" stroke="#0072B2" stroke-width="1.6"/>
+<text x="900.0" y="266.0" text-anchor="middle" fill="#1a1a1a" style="font-size:18px">hold in memory</text>
+<rect x="571.0" y="244.0" width="150.0" height="32.0" rx="8" fill="#ffffff" stroke="#0072B2" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="646.0" y="266.0" text-anchor="middle" fill="#1a1a1a" style="font-size:18px">consolidate</text>
+<line x1="742.0" y1="180.0" x2="804.0" y2="180.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
+<line x1="900.0" y1="198.0" x2="900.0" y2="240.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
+<line x1="646.0" y1="242.0" x2="646.0" y2="200.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
+<path d="M749.0 268.0 A24 24 0 0 1 761.0 247.2" fill="none" stroke="#0072B2" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M761.0 247.2 A24 24 0 0 1 785.0 247.2" fill="none" stroke="#c8c8c8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M785.0 247.2 A24 24 0 0 1 797.0 268.0" fill="none" stroke="#D55E00" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="773.0" y1="268.0" x2="757.4" y2="259.0" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="773.0" cy="268.0" r="3" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1"/>
+<line x1="815.0" y1="260.0" x2="803.0" y2="260.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aInk)"/>
+<line x1="743.0" y1="260.0" x2="725.0" y2="260.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#aBlue)"/>
+<text x="773.0" y="292.0" text-anchor="middle" fill="#6b6b6b" style="font-size:17px">stability check</text>
+<text x="773.0" y="226.0" text-anchor="middle" fill="#6b6b6b" style="font-size:17px">repeats with every update</text>
+<rect x="548.0" y="300.0" width="177.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="558.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">temporal anchoring</text>
+<rect x="733.0" y="300.0" width="161.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="743.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">evidence retrieval</text>
+<rect x="548.0" y="334.0" width="154.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="558.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">self-written edits</text>
+<rect x="710.0" y="334.0" width="186.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="720.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">weight consolidation</text>
+<rect x="1086.0" y="88.0" width="390.0" height="288.0" rx="12" fill="#fafbfc" stroke="#d6dbe1" stroke-width="1.2"/>
+<rect x="1102.0" y="102.0" width="40.0" height="40.0" rx="9" fill="#e6f0f7" stroke="none" stroke-width="0"/>
+<text x="1154.0" y="119.0" text-anchor="start" fill="#1a1a1a" style="font-size:23px;font-weight:700">(c) Verify</text>
+<text x="1154.0" y="143.0" text-anchor="start" fill="#6b6b6b" style="font-size:18.5px">Testing whether updates hold</text>
+<path d="M1113 123 L1119.5 129.5 L1132 115" fill="none" stroke="#0072B2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1142 174 H1288 V218 C1244 200 1192 177 1142 174 Z" fill="#D55E00" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" fill-opacity="0.13"/>
+<line x1="1138.0" y1="164.0" x2="1138.0" y2="270.0" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="1138.0" y1="270.0" x2="1288.0" y2="270.0" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round"/>
+<line x1="1288.0" y1="270.0" x2="1346.0" y2="270.0" stroke="#1a1a1a" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 3" marker-end="url(#aInk)"/>
+<line x1="1142.0" y1="174.0" x2="1288.0" y2="174.0" stroke="#0072B2" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M1142 174 C1192 177 1244 200 1288 218" fill="none" stroke="#1a1a1a" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1142.0" y1="258.0" x2="1288.0" y2="258.0" stroke="#9b9b9b" stroke-width="2.0" stroke-linecap="round"/>
+<line x1="1288.0" y1="174.0" x2="1338.0" y2="174.0" stroke="#0072B2" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M1288 218 C1306 224 1322 230 1338 232" fill="none" stroke="#1a1a1a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="1288.0" y1="258.0" x2="1338.0" y2="258.0" stroke="#9b9b9b" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="1258.0" y="195.0" text-anchor="middle" fill="#D55E00" style="font-size:17px">forgotten</text>
+<text x="1348.0" y="180.0" text-anchor="start" fill="#0072B2" style="font-size:19px">target</text>
+<text x="1348.0" y="238.0" text-anchor="start" fill="#1a1a1a" style="font-size:19px">editing</text>
+<text x="1348.0" y="265.0" text-anchor="start" fill="#6b6b6b" style="font-size:19px">retrieval</text>
+<text x="1126.0" y="217.0" text-anchor="middle" fill="#6b6b6b" style="font-size:17px" transform="rotate(-90 1126 217.0)">knowledge retained</text>
+<text x="1138.0" y="288.0" text-anchor="start" fill="#6b6b6b" style="font-size:19px">number of updates</text>
+<rect x="1104.0" y="300.0" width="129.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="1114.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">temporal drift</text>
+<rect x="1241.0" y="300.0" width="174.0" height="28.0" rx="5" fill="#eef1f4" stroke="#8a929b" stroke-width="1.2"/>
+<text x="1251.0" y="319.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">generated answers</text>
+<rect x="1104.0" y="334.0" width="158.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="1114.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">label-free checks</text>
+<rect x="1270.0" y="334.0" width="174.0" height="28.0" rx="5" fill="#ffffff" stroke="#8a929b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="1280.0" y="353.0" text-anchor="start" fill="#1a1a1a" style="font-size:18px">histories of change</text>
+<line x1="458.0" y1="214.0" x2="526.0" y2="214.0" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aInk)"/>
+<line x1="1014.0" y1="214.0" x2="1082.0" y2="214.0" stroke="#1a1a1a" stroke-width="1.8" stroke-linecap="round" marker-end="url(#aInk)"/>
+<path d="M1200 376 V398 H239.0 V378" fill="none" stroke="#6b6b6b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aGray)"/>
+<path d="M770 398 V378" fill="none" stroke="#6b6b6b" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#aGray)"/>
+<rect x="918" y="385" width="134" height="26" fill="#ffffff"/>
+<text x="985.0" y="404.0" text-anchor="middle" fill="#6b6b6b" style="font-size:17px">failure cases</text>
+<line x1="1400.0" y1="376.0" x2="1400.0" y2="424.0" stroke="#0072B2" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aBlue)"/>
+<text x="1388.0" y="420.0" text-anchor="end" fill="#0072B2" style="font-size:19px">verified updates</text>
+<text x="24.0" y="420.0" text-anchor="start" fill="#6b6b6b" style="font-size:19px">maintained model over time</text>
+<line x1="24.0" y1="432.0" x2="1475.0" y2="432.0" stroke="#1a1a1a" stroke-width="1.6" stroke-linecap="round" marker-end="url(#aInk)"/>
+<circle cx="24.0" cy="432.0" r="4.5" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1"/>
+<circle cx="140.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="200.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="260.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="320.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="380.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="440.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="500.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="560.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="620.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="680.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="740.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="800.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="860.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="920.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="980.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1040.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1100.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1160.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1220.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1280.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1340.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+<circle cx="1400.0" cy="432.0" r="4.5" fill="#0072B2" stroke="#0072B2" stroke-width="1"/>
+</svg>

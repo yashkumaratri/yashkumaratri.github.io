@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Agenda | Yash Kumar Atri</title>
+    <meta name="description" content="Research agenda of Yash Kumar Atri: maintainable foundation models that can be updated safely from any source of change, through targeted knowledge editing, continual learning without forgetting, and testing whether updates hold." />
+    <meta name="author" content="Yash Kumar Atri" />
+    <meta name="theme-color" content="#f4f2ed" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1316" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://yashkumaratri.com/research.html" />
+    <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Yash Kumar Atri" />
+    <meta property="og:title" content="Research Agenda | Yash Kumar Atri" />
+    <meta property="og:description" content="Research agenda of Yash Kumar Atri: maintainable foundation models that can be updated safely from any source of change, through targeted knowledge editing, continual learning without forgetting, and testing whether updates hold." />
+    <meta property="og:url" content="https://yashkumaratri.com/research.html" />
+    <meta property="og:image" content="https://yashkumaratri.com/attachments/yash-720.jpg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@yashkumaratri" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+    <link href="assets/site.css?v=7" rel="stylesheet" />
+    <script>try{var d=localStorage.getItem('dark');if(d===null?matchMedia('(prefers-color-scheme: dark)').matches:d==='true')document.documentElement.classList.add('dark')}catch(e){}</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar" id="topbar">
+      <div class="wrap bar">
+        <a class="brand" href="./">Yash Kumar Atri</a>
+        <nav class="nav" id="siteNav" aria-label="Main">
+          <a href="./">Home</a>
+          <a href="research.html" aria-current="page">Research</a>
+          <a href="publications.html">Publications</a>
+          <a href="talks.html">Talks</a>
+          <a href="cv.html">CV</a>
+        </nav>
+        <div class="bar-actions">
+          <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
+          <button id="menuBtn" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav"><i class="fas fa-bars" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="page-head">
+        <p class="eyebrow">Research agenda</p>
+        <h1>Toward maintainable foundation models</h1>
+        <p class="lede">Foundation models, from language models to vision-language assistants, are trained once and then used for years while the facts, guidelines, and norms they encode keep changing. My research keeps them correct after deployment along three directions: repairing what a model gets wrong, adapting it as the world changes, and verifying that its updates hold. Together they work toward maintainable models: models that can be updated safely from any source of change, whether new evidence, expert corrections, or feedback from the people who use them.</p>
+      </section>
+
+      <div class="claim-row">
+        <blockquote class="claim">
+          <p>A model can be updated reliably only if it knows how its knowledge is structured: which facts depend on which, and when each one holds.</p>
+        </blockquote>
+        <div class="claim-text">
+          <p>My work brings together three elements rarely combined in model editing and continual learning: explicit structure that decides what an update may touch, time as a property of knowledge, and settings beyond text, such as vision-language models.</p>
+          <p>MedKIT shows how far current methods are from this goal. Across twelve knowledge-integration strategies, the methods that gained the most from a new update tended to lose the most as later updates accumulated, while retrieval-based methods stayed stable but gained little. No existing method achieves both.</p>
+        </div>
+      </div>
+
+      <figure class="figure">
+        <a class="figure-scroll" href="assets/img/research-overview.svg?v=3" target="_blank" rel="noopener" aria-label="Open the research overview figure at full size">
+          <img src="assets/img/research-overview.svg?v=3" width="1500" height="446" loading="lazy" alt="Overview of maintainable models. Corrections and feedback, and a stream of new evidence, reach a deployed model over time. Repair edits a known error and the facts that depend on it, with rollback. Adapt runs as a loop that reads new evidence, holds it in memory, checks stability, and consolidates. Verify measures how much knowledge is retained as updates accumulate." />
+        </a>
+        <figcaption><strong>Research overview.</strong> Changes reach a deployed model from different sources: corrections and feedback on specific errors, and a stream of new evidence. (a) Repair fixes a known error and only the facts that depend on it, and can be rolled back. (b) Adapt runs as a loop: the model reads new evidence, holds it in memory, and checks it against stable knowledge; writing its own edits and consolidating them into the weights is future work. (c) Verify measures how much is retained as updates accumulate. Solid tags mark current work and dashed tags mark future directions. <span class="figure-hint">Tap the figure to open it at full size.</span></figcaption>
+      </figure>
+
+      <nav class="jump" aria-label="Research directions">
+        <a href="#repair"><span class="tag">Repair</span><span>Targeted knowledge editing</span></a>
+        <a href="#adapt"><span class="tag">Adapt</span><span>Continual learning without forgetting</span></a>
+        <a href="#verify"><span class="tag">Verify</span><span>Testing whether updates hold</span></a>
+        <a href="#agenda"><span class="tag">Agenda</span><span>The next five years</span></a>
+      </nav>
+
+      <section class="r-section" id="repair">
+        <div class="r-intro">
+          <span class="tag">Repair</span>
+          <h2>Targeted knowledge editing</h2>
+          <p>Some errors are specific and already identified: a drug label changes, a guideline is reversed, or a model misreads an image. Repair fixes them directly, without retraining and without breaking anything else. The difficulty is that knowledge is connected. If a drug's recommended dose changes, answers about treatment plans that use it should change too, while answers about unrelated drugs should not.</p>
+          <p><strong>HYPE</strong> stores the knowledge being edited as a map of its relationships and makes each edit follow that map, so a correction reaches the facts that depend on it while unrelated knowledge stays intact. It clearly outperformed existing editors on questions that chain several facts together, where a partial correction does the most harm. With collaborators, I am now bringing editing to vision-language models, keeping risky edits in a separate memory so they can be undone completely if they prove wrong.</p>
+          <h3 class="next-title">Next</h3>
+          <ul class="next-list">
+            <li><strong>Updates from any source.</strong> Turning new evidence, expert corrections, and feedback from the people who use a model into the same kind of targeted, checked update.</li>
+            <li><strong>Edits that generalize.</strong> Making edits follow the meaning of a fact rather than the wording of one question, for both text and images.</li>
+            <li><strong>Circuit-level edits.</strong> Using interpretability tools to find where a model stores a fact and confining each edit there, so edits are cheaper and easier to explain.</li>
+          </ul>
+        </div>
+        <div class="r-papers">
+          <h3>Current work</h3>
+          <ul class="paper-list">
+            <li><span class="alias">HYPE</span> <a href="https://arxiv.org/abs/2505.18343" target="_blank" rel="noopener noreferrer">Lifelong Model Editing with Graph-Based External Memory</a><span class="v">Findings of ACL 2025</span></li>
+            <li class="ongoing"><span class="ongoing-tag">In progress</span> Editing vision-language models, with risky edits kept in a removable memory so they can be undone.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="r-section" id="adapt">
+        <div class="r-intro">
+          <span class="tag">Adapt</span>
+          <h2>Continual learning without forgetting</h2>
+          <p>Most knowledge does not change one known fact at a time. Guidelines are revised and new studies appear in a continuing stream, and no one lists in advance which facts they affect. Adapt is about models that keep up with this stream over their whole working life: taking in what is new, recognizing what is outdated, and keeping what is still true. It is the center of my future research.</p>
+          <p>With surgeons and dietitians from the IFSO Artificial Intelligence Task Force, I built <strong>bRAGgen</strong>, a system that answers bariatric surgery patients' questions using the latest medical evidence. It separates knowledge that stays stable, such as which drugs to avoid after surgery, from knowledge that changes, such as who qualifies for surgery, so that only the second kind is updated. Specialists in five countries rated its answers as clearly better than those of every model it was built on.</p>
+          <h3 class="next-title">Next</h3>
+          <ul class="next-list">
+            <li><strong>From new evidence to updates.</strong> Models that read a revised guideline or a new study, find which of their beliefs it contradicts, and write their own updates, checked for harm before anything changes inside the model.</li>
+            <li><strong>Building knowledge in safely.</strong> A continual learner that holds new knowledge in memory first and consolidates it into the model gradually, over thousands of updates, once it has proven stable and useful.</li>
+            <li><strong>Time as part of knowledge.</strong> A 2019 guideline is still a true record of 2019 practice. Models should remember when each fact held, so they can answer for any point in time.</li>
+          </ul>
+        </div>
+        <div class="r-papers">
+          <h3>Current work</h3>
+          <ul class="paper-list">
+            <li><span class="alias">bRAGgen</span> <a href="https://link.springer.com/article/10.1007/s11695-026-08746-7" target="_blank" rel="noopener noreferrer">A Temporally Anchored Retrieval-Augmented Generation Framework for Metabolic and Bariatric Surgery Patient Education</a><span class="v">Obesity Surgery 2026</span></li>
+            <li class="ongoing"><span class="ongoing-tag">In progress</span> Continual updating that holds new knowledge in memory and builds in only what is judged safe.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="r-section" id="verify">
+        <div class="r-intro">
+          <span class="tag">Verify</span>
+          <h2>Testing whether updates hold</h2>
+          <p>Progress in editing and continual learning is only as believable as the tests behind it. A method that looks reliable after one update can fail after many, and a model that answers correctly once can lose the answer a few turns into a conversation.</p>
+          <p><strong>ChronoScope</strong> asks whether a model keeps track of time in a conversation. Across more than a million conversations built automatically from Wikidata, leading models drift toward the present even when they know the right answer, and the drift worsens as conversations grow longer. The benchmark, its evaluation code, and multilingual Wikidata label maps are publicly released. <strong>MedKIT</strong> asks whether a model can use a clinical update rather than merely repeat it: models often recalled a new fact when asked directly but failed to apply it when the question was rephrased or combined with other knowledge.</p>
+          <h3 class="next-title">Next</h3>
+          <ul class="next-list">
+            <li><strong>Self-checks.</strong> Tests that a model can run on its own updates before accepting them, since people cannot write every test once models write their own updates.</li>
+            <li><strong>Benchmarks from real histories of change.</strong> Dated revisions to clinical guidelines, Wikidata, and the scientific literature, following models through hundreds of updates in text and images.</li>
+            <li><strong>Robustness of edits.</strong> Checking whether an edit survives small changes to the input, such as a cropped image or a reworded question.</li>
+          </ul>
+        </div>
+        <div class="r-papers">
+          <h3>Current work</h3>
+          <ul class="paper-list">
+            <li><span class="alias">ChronoScope</span> <a href="https://arxiv.org/abs/2604.23051" target="_blank" rel="noopener noreferrer">Evaluating Temporal Consistency in Multi-Turn Language Models</a><span class="v">ACL 2026</span></li>
+            <li><a href="https://arxiv.org/abs/2609.38543" target="_blank" rel="noopener noreferrer">MedKIT: Evaluating Knowledge Integration and Generalization in Large Language Models</a><span class="v">NeurIPS 2026, Evaluations and Datasets Track</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="agenda" id="agenda">
+        <span class="tag">Agenda</span>
+        <h2>The next five years</h2>
+        <p class="agenda-lede">I am building a research group around one question: how can a deployed foundation model stay correct as the world changes, without retraining and without forgetting?</p>
+        <div class="agenda-grid">
+          <div class="agenda-card">
+            <div class="agenda-when">Years 1–2</div>
+            <h3>Projects ready for first students</h3>
+            <ul>
+              <li>Scaling safe editing to larger models that work with images and text, and testing whether edits carry over to new images and rewordings.</li>
+              <li>A public benchmark built from real histories of change, from clinical guidelines to Wikidata to the scientific literature, where every update has a known date and a known correct answer.</li>
+              <li>Models that read a new document, such as a revised guideline or a new study, and write the updates it implies, evaluated against updates written by domain experts.</li>
+              <li>Updating from interaction: turning the corrections and feedback a model receives in use into checked, reversible updates.</li>
+            </ul>
+          </div>
+          <div class="agenda-card">
+            <div class="agenda-when">Years 3–5</div>
+            <h3>Maintainable models</h3>
+            <ul>
+              <li>Models that accept change from any source: updates they write themselves from new evidence, corrections from experts, and feedback from the people who use them, each checked before it takes effect.</li>
+              <li>A record of every change that the people responsible for a model can inspect and undo.</li>
+              <li>Repair supplies precise, reversible edits; Adapt supplies the rules for when knowledge becomes permanent; Verify supplies the checks a model runs on itself.</li>
+              <li>Extending from models that answer questions to AI agents that take actions, where acting on an outdated protocol or a removed software function does real harm.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="r-section" id="summarization">
+        <div class="r-intro">
+          <span class="tag">Foundations</span>
+          <h2>Summarization and data quality</h2>
+          <p>This view grew out of my PhD at IIIT Delhi, <em>Advancing text summarization with conscience, comprehension, and multimodality</em>. I developed models that condense many documents, or text, images, and figures, into one summary without distorting the sources, using attention, graph-based, and hypercomplex representations. Constraining how information flows between sources, the idea behind HYPE, started here.</p>
+          <p>I also studied data quality: finding mislabeled samples, measuring bias in summarization corpora, and showing how such flaws carry over into the systems trained on them. A citation classification model from this period was deployed in RAxter (now Enago Read), and the summarization work led to a granted patent.</p>
+        </div>
+        <div class="r-papers">
+          <h3>PhD papers</h3>
+          <ul class="paper-list">
+            <li><a href="https://dl.acm.org/doi/10.1145/3580305.3599830" target="_blank" rel="noopener noreferrer">Fusing Multimodal Signals on Hyper-Complex Space for Extreme Abstractive Text Summarization (TL;DR) of Scientific Contents</a><span class="v">KDD 2023</span></li>
+            <li><a href="https://aclanthology.org/2023.emnlp-main.133/" target="_blank" rel="noopener noreferrer">Promoting Topic Coherence and Inter-Document Consorts in Multi-Document Summarization via Simplicial Complex and Sheaf Graph</a><span class="v">EMNLP 2023</span></li>
+            <li><a href="https://ieeexplore.ieee.org/abstract/document/10261260" target="_blank" rel="noopener noreferrer">Multi-Document Summarization Using Selective Attention Span and Reinforcement Learning</a><span class="v">IEEE/ACM TASLP 2023</span></li>
+            <li><a href="https://dl.acm.org/doi/10.1016/j.knosys.2021.107152" target="_blank" rel="noopener noreferrer">See, Hear, Read: Leveraging Multimodality with Guided Attention for Abstractive Text Summarization</a><span class="v">Knowledge-Based Systems 2021</span></li>
+            <li><a href="https://arxiv.org/abs/2312.06022" target="_blank" rel="noopener noreferrer">Exploiting Representation Bias for Data Distillation in Abstractive Text Summarization</a><span class="v">Preprint 2023</span></li>
+            <li><a href="https://aclanthology.org/2020.findings-emnlp.254/" target="_blank" rel="noopener noreferrer">Corpora Evaluation and System Bias Detection in Multi-Document Summarization</a><span class="v">Findings of EMNLP 2020</span></li>
+            <li><a href="https://dl.acm.org/doi/abs/10.1145/3487351.3488361" target="_blank" rel="noopener noreferrer">Assessing the Quality of the Datasets by Identifying Mislabeled Samples</a><span class="v">ASONAM 2021</span></li>
+            <li><a href="https://link.springer.com/chapter/10.1007/978-3-031-33383-5_1" target="_blank" rel="noopener noreferrer">Inline Citation Classification Using Peripheral Context and Time-Evolving Augmentation</a><span class="v">PAKDD 2023 · deployed in RAxter (now Enago Read)</span></li>
+            <li><a href="attachments/patent.jpg" target="_blank" rel="noopener">System and Method for Text Summarization</a><span class="v">Indian Patent No. 569728, granted 2025</span></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap foot">
+        <div class="foot-id">
+          <div class="foot-name">Yash Kumar Atri</div>
+          <div>Postdoctoral Research Associate, School of Data Science, University of Virginia</div>
+          <div>1919 Ivy Road, Charlottesville, VA 22903</div>
+          <div><a href="mailto:atri@virginia.edu">atri@virginia.edu</a> · <a href="mailto:yashkumaratri@gmail.com">yashkumaratri@gmail.com</a></div>
+        </div>
+        <ul class="foot-links">
+          <li><a href="https://scholar.google.com/citations?user=sTyStXIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a></li>
+          <li><a href="https://github.com/yashkumaratri" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a></li>
+          <li><a href="https://orcid.org/0000-0003-4992-0505" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid" aria-hidden="true"></i><span>ORCID</span></a></li>
+          <li><a href="https://twitter.com/yashkumaratri" target="_blank" rel="noopener noreferrer"><i class="fab fa-x-twitter" aria-hidden="true"></i><span>Twitter</span></a></li>
+          <li><a href="https://www.linkedin.com/in/yashkumaratri/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a></li>
+        </ul>
+        <div class="foot-meta">© 2026 Yash Kumar Atri · Last updated November 2026</div>
+      </div>
+    </footer>
+    <script src="assets/site.js?v=3"></script>
+  </body>
+</html>
